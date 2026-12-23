@@ -22,18 +22,12 @@ vim.keymap.set("n", "<leader>hh", function()
     local filename = vim.fn.expand("%:t")
 
     vim.api.nvim_buf_set_lines(0, 0, 0, false, {
-        "<?php",
-        "",
         "/*",
         " * Copyright (c) 2026 Andrea Peverelli",
-        " * https://github.com/andreapeverelli/.git",
+        " * https://github.com/andreapeverelli/",
         " *",
-        " * SPDX-License-Identifier: GPL-3.0-only",
+        " * SPDX-License-Identifier: LGPL-3.0-only",
         " */",
-        "",
-        "declare(strict_types=1);",
-        "",
-        "namespace AndreaPeverelli\\;",
         "",
     })
 end, { desc = "Insert file header" })

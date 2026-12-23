@@ -15,7 +15,10 @@ return {
                 "yaml",
                 "html",
                 "css",
+                "scss",
                 "javascript",
+                "typescript",
+                "tsx",
             })
 
             vim.api.nvim_create_autocmd("FileType", {
@@ -26,7 +29,11 @@ return {
                     "yaml",
                     "html",
                     "css",
+                    "scss",
                     "javascript",
+                    "javascriptreact",
+                    "typescript",
+                    "typescriptreact",
                 },
                 callback = function()
                     vim.treesitter.start()
